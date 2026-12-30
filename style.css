@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 20px;
+}
+
+.atm-machine {
+  width: 430px;
+  max-width: 100%;
+  background: linear-gradient(180deg, #d7dde3, #9aa7b1);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+.atm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.atm-header h1 {
+  font-size: 24px;
+  color: #12324a;
+}
+
+.card-slot {
+  background: #12324a;
+  color: #7ee787;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.screen {
+  min-height: 340px;
+  background: linear-gradient(180deg, #0b3d66, #082f4d);
+  color: white;
+  border: 10px solid #222;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.screen h2 {
+  margin-bottom: 14px;
+  font-size: 26px;
+}
+
+.screen p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.pin-dots {
+  font-size: 34px;
+  letter-spacing: 10px;
+  margin: 24px 0;
+  min-height: 44px;
+}
+
+.amount-display {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 24px 0;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.menu-btn {
+  background: white;
+  color: #0b3d66;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  background: #cfe8ff;
+}
+
+.message {
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+.error {
+  color: #ffb3b3;
+}
+
+.success {
+  color: #9dffb0;
+}
+
+.history-list {
+  text-align: left;
+  margin-top: 16px;
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.history-item {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.keypad button {
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  background: #f4f6f8;
+  color: #12324a;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #6f7d88;
+}
+
+.keypad button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #6f7d88;
+}
+
+.keypad .key-clear {
+  background: #d64545;
+  color: white;
+  font-size: 16px;
+}
+
+.keypad .key-enter {
+  background: #2e9e4f;
+  color: white;
+  font-size: 16px;
+}
